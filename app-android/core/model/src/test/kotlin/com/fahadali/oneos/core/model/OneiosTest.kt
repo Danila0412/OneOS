@@ -158,7 +158,7 @@ class OneiosTest {
         }
         assertTrue(OneiosSystem.gate(a56, ticked = true).detail.contains("iOS 16.5 (20F66)"))
         assertFalse(OneiosSystem.offeredOn("SM-S916B", "dm2q", "SM8550"))
-        assertFalse(OneiosSystem.offeredOn("SM-S918B", "dm3q", "SM8550"))
+        assertTrue(OneiosSystem.offeredOn("SM-S918B", "dm3q", "SM8550"))
 
         val devices = OneiosSystem.hostDevicesOf(
             """{"format":1,"devices":[{"name":"galaxy-s25-ultra","models":["SM-S938"],"socs":["SM8750"],"takeover":false,"tested":false,"note":"From devices.json note.","images":["24A446","24B156"]}]}""",

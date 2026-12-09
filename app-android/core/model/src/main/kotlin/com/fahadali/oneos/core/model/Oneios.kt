@@ -72,6 +72,7 @@ object OneiosSystem {
         Profiles.ID_S_ULTRA_8750,
         Profiles.ID_S_PLUS_8750,
         Profiles.ID_S_8750,
+        Profiles.ID_S_ULTRA_8550,
         Profiles.ID_S_8550,
         Profiles.ID_S_ULTRA_8550,
         Profiles.ID_S_ULTRA_8850,
