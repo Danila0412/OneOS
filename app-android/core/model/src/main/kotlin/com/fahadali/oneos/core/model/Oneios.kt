@@ -73,6 +73,7 @@ object OneiosSystem {
         Profiles.ID_S_PLUS_8750,
         Profiles.ID_S_8750,
         Profiles.ID_S_8550,
+        Profiles.ID_S_ULTRA_8550,
         Profiles.ID_S_ULTRA_8850,
         Profiles.ID_S_8850,
         Profiles.ID_S_8850_JP,
@@ -125,7 +126,7 @@ object OneiosSystem {
      * S26 Ultra (where YMGPwcca/OneOS's Framework-takeover experiment it comes from ran). The same two rows of OneiOS's
      * host table allow `session-mode=takeover`; the switch asks xnuhost (`--host-info`) before it stops anything.
      */
-    val TAKEOVER_PROFILE_IDS: Set<String> = setOf(Profiles.ID_S_ULTRA_8650, Profiles.ID_S_ULTRA_8850)
+    val TAKEOVER_PROFILE_IDS: Set<String> = setOf(Profiles.ID_S_ULTRA_8650, Profiles.ID_S_ULTRA_8850, Profiles.ID_S_ULTRA_8550)
 
     /** The toggle's title and its warning, on the Switch sheet. */
     const val TAKEOVER_TITLE = "Android takeover (faster, experimental)"

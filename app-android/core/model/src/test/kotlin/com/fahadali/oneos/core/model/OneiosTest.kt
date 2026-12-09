@@ -51,7 +51,7 @@ class OneiosTest {
     @Test
     fun theS24UltraTheS25sTheS26sAndTheA56AreOfferedOnlyTheS24UltraIsTested() {
         val offered = setOf(
-            Profiles.ID_S_ULTRA_8650, Profiles.ID_S_ULTRA_8750, Profiles.ID_S_PLUS_8750, Profiles.ID_S_8750, Profiles.ID_S_8550, Profiles.ID_S_ULTRA_8850,
+            Profiles.ID_S_ULTRA_8650, Profiles.ID_S_ULTRA_8750, Profiles.ID_S_PLUS_8750, Profiles.ID_S_8750, Profiles.ID_S_8550, Profiles.ID_S_ULTRA_8550, Profiles.ID_S_ULTRA_8850,
             Profiles.ID_S_8850, Profiles.ID_S_8850_JP, Profiles.ID_S_9965, Profiles.ID_A56,
         )
         for (p in Profiles.BUILT_IN) {
@@ -83,7 +83,7 @@ class OneiosTest {
         assertFalse(OneiosSystem.testedOn(Profiles.resolve("SM-S911B", "dm1q", "SM8550").profile))
         // The S23+ and S23 Ultra (dm2q/dm3q) have no OneiOS host row yet: not offered.
         assertFalse(OneiosSystem.offeredOn("SM-S916B", "dm2q", "SM8550"))
-        assertFalse(OneiosSystem.offeredOn("SM-S918B", "dm3q", "SM8550"))
+        assertTrue(OneiosSystem.offeredOn("SM-S918B", "dm3q", "SM8550"))
         // The S25 Edge has no OneiOS host row: not offered.
         assertFalse(OneiosSystem.offeredOn("SM-S937B", "psq", "SM8750"))
         // The Galaxy A56 (OneiOS issue 73): offered, with iOS 16.5; untested on an A56.
